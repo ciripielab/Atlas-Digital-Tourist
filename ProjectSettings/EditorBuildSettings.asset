@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/StartLogo.unity
+    guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/Scenes/LogIn.unity
+    guid: 63c4972f6f7cd7b46ad20c0f1a84f036
+  - enabled: 1
+    path: Assets/Scenes/Percorsi.unity
+    guid: 33b198aa3fed0bf4caecd6113f426105
+  - enabled: 1
+    path: Assets/Scenes/AtlasMap.unity
+    guid: 16559d7dfd9dc824d98f208f6332c2a1
+  - enabled: 0
+    path: Assets/Scenes/AtlasNavigation.unity
+    guid: 68a00608d6f55604d8cc6a627d22af75
+  - enabled: 1
+    path: Assets/Scenes/Panorama360.unity
+    guid: 66ba2ac09c4210449b0e9cdb81714425
+  - enabled: 1
+    path: Assets/Scenes/Video360.unity
+    guid: 3ad91f3709c495f458fe864a0823bc86
+  - enabled: 1
+    path: Assets/Scenes/AtlasVideo.unity
+    guid: fc24fbd04168aac45beba773f2bbc986
+  - enabled: 1
+    path: Assets/Scenes/FullScreenVideo.unity
+    guid: d58602893e02d0a4caf89bc75b7143be
+  - enabled: 1
+    path: Assets/Scenes/AtlasNavigator.unity
+    guid: a312da3c51603f3498627f5eefedea66
+  - enabled: 1
+    path: Assets/Scenes/AtlasFoto.unity
+    guid: 5b52b895c4e6417459f84f5185c0837b
+  - enabled: 1
+    path: Assets/Scenes/QRCodeScanner.unity
+    guid: 7c17e69b52db7e6458ff448e1e2a9433
+  - enabled: 1
+    path: Assets/Scenes/AtlasAR3D.unity
+    guid: 386947d73820cac4daf931ff203d4d3a
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: dc4a24834b905dc49a358d9331455524, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 6f55ff634f8e0404ba64bf5f77687645, type: 2}
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: 4ae13420bd1aae0469cc88af761297fc, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 7c7d2b6ab1d5a2f4797098bb84f60df9, type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000, guid: 70df34aba9302a848b67d98926894454, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 2c74a0ca0a3f44642bf204cb750cb904, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: ddd6ef12e02f8804890756fc401019a2, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: ff012e2e3c117c045ac660188e369f66, type: 2}

@@ -1,0 +1,49 @@
+flowchart TD
+    A[Utente apre un POI] --> B[MapController / NavigatorController]
+    B --> C[Salva stato globale:<br/>currIdPOI<br/>multimediaPoiList]
+
+    C --> D[Utente preme pulsante QR]
+    D --> E[LoadScene QRCodeScanner]
+
+    E --> F[WebCamSetup.Start]
+    F --> G[Inizializza ZXing]
+    F --> H[Richiede permesso camera]
+    F --> I[Avvia WebCamTexture]
+    F --> J[Mostra nome POI]
+
+    I --> K[WebCamSetup.Update]
+    K --> L{Timer scan scaduto?}
+    L -- No --> K
+    L -- Si --> M[Legge pixel camera]
+    M --> N[ZXing Decode]
+
+    N --> O{QR trovato?}
+    O -- No --> K
+    O -- Si --> P[Ferma webcam]
+    P --> Q[arURL = testo del QR]
+    Q --> R[GET arURL con Bearer token]
+
+    R --> S{Richiesta OK?}
+    S -- No --> T[ResumeScanning]
+    T --> K
+
+    S -- Si --> U[Legge JSON API]
+    U --> V[Estrae:<br/>multimedia.id<br/>multimedia.tipologia]
+
+    V --> W[Confronta multimedia.id<br/>con VariabiliGlobali.multimediaPoiList]
+
+    W --> X{ID trovato nella lista del POI corrente?}
+    X -- No --> Y[Mostra warningPanel]
+    Y --> Z[Utente chiude warning]
+    Z --> T
+
+    X -- Si --> AA[Salva currMultPOI]
+    AA --> AB[StartMultimedia]
+
+    AB --> AC{tipologia}
+    AC -- Immagini Panoramiche 360 --> AD[LoadScene Panorama360]
+    AC -- video360 --> AE[LoadScene Video360]
+    AC -- Contenuto Video --> AF[LoadScene AtlasVideo]
+    AC -- Foto --> AG[LoadScene AtlasFoto]
+    AC -- Scheda Descrittiva --> AH[LoadScene AtlasFoto]
+    AC -- Contenuto Audio --> AI[Non gestito al momento]
